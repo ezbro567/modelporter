@@ -1,0 +1,9 @@
+{
+  "name": "modelporter",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A small OpenAI-compatible HTTP gateway for a local Ollama server.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
